@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:192039,45:2f375e,80:b45829,100:e37c00&height=170&section=header&text=Tamir%20Barrera&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Web%20Full%20Stack%20%E2%80%A2%20Java%20%26%20JavaScript&descAlignY=62&descSize=18&descColor=e5e7eb" alt="Tamir Barrera banner" />
+  <img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:192039,45:2f375e,80:b45829,100:e37c00&height=170&section=header&text=Tamir%20Barrera&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Web%20Full%20Stack%20%E2%80%A2%20Java%20%26%20JavaScript&descAlignY=62&descSize=18&descColor=e5e7eb](https://media.licdn.com/dms/image/v2/D4D16AQG5SeVX3FCNDg/profile-displaybackgroundimage-shrink_350_1400/B4DaItlnLjJUAc-/0/1796061164633?e=1799280000&v=beta&t=QxcUk_Q5CGznIjgDyRMW6AlvUZpkcp9tqhz0K203l24)" alt="Tamir Barrera banner" />
 </div>
 
 <p align="center">
